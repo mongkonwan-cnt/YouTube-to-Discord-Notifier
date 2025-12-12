@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# env / secrets
+.env
+.env.*.local
+
+# build output
+dist/
+*.tsbuildinfo
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# runtime state (your notifier state)
+state.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
